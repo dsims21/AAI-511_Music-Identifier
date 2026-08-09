@@ -13,7 +13,7 @@ Experienced musicians can often detect composer based off the unique style, but 
 # Result
 The CNN outperformed the LSTM, suggesting for this feature set, short-range musical patterns are more discriminative of a composers identity than long-range dependencies.
 
-## Repository Contents
+# Repository Contents
 AAI_511_Group_6_Final_Project.ipynb
 Description: Full pipeline data download, preprocessing, EDA, Model Training, and Model Evaluation
 
@@ -29,14 +29,14 @@ Description: Full pipeline data download, preprocessing, EDA, Model Training, an
   - Duration - length note is sustained
   - Velocity - note intensity
 
- ## Model Architectures
- # LSTM Classifer
+ # Model Architectures
+ ## LSTM Classifer
  Rationale: Designed to capture long-range sequential dependencies across a musical phrase
  
- # CNN Classifer
+ ## CNN Classifer
  Rationale: Designed to capture short- range motifs, treating the note sequence as a 1D image
 
-## How to Run
+# How to Run
 1. Open AAI_511_Group_6_Final_Project.ipynb in Google Colab (recommended) or Jupyter.
 2. Run the setup cells to install dependencies (pretty_midi, pypianoroll, kagglehub) and download the dataset from Kaggle.
 3. Run the preprocessing and EDA cells to build df_files, extract features, and generate the sequence dataset.
